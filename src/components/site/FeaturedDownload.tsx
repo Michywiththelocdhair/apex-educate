@@ -35,7 +35,7 @@ export function FeaturedDownload({ heading, dark = false }: { heading?: ReactNod
           ))}
         </ul>
         <div className="ax-actions" style={{ paddingTop: 6, alignItems: "center" }}>
-          <Link href={featured.href} className={`ax-btn${dark ? " ax-btn--sea" : ""}`}>{featured.button}</Link>
+          <Link href={featured.href} className={`ax-btn ${dark ? "ax-btn--glow" : "ax-btn--ember"}`}>{featured.button}</Link>
           <span className="ax-small" style={dark ? { color: "#c3d3dc" } : undefined}>{featured.note}</span>
         </div>
       </div>

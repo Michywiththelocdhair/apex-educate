@@ -24,6 +24,8 @@
   --sea: #a8cadc;
   --sea-deep: #6f9db5;
   --mist: #eef4f7;
+  --ember: #ae4e10; /* burnt orange from the book cover: accents only */
+  --ember-glow: #e8935a; /* lighter orange, for use on deep navy only */
   --radius: 6px;
   --radius-lg: 8px;
   --max: 1240px;
@@ -1003,3 +1005,18 @@ h1 em, h2 em { font-family: var(--voice); font-style: italic; color: var(--accen
   .csl-card { grid-template-columns: minmax(0, 1fr); padding: 14px 14px 28px; gap: 22px; }
   .csl-card > .ax-stack { padding: 0 10px; }
 }
+
+/* ---------- Orange accent (from the book cover), used sparingly ----------
+   --ember (#ae4e10) on white, mist and sea-glass; --ember-glow (#e8935a) on deep navy.
+   Replaces white-on-sea-glass accents, which were hard to read. */
+.ax-sea .ax-h1 em, .ax-sea .ax-h2 em, .ax-sea .ax-mega em, .ax-cta .ax-mega em, .ax-statement em { color: var(--ember); }
+.ax-label::before { background: var(--ember); }
+.ax-ink .ax-label::before, .ax-navy .ax-label::before, .ax-hero-ink .ax-label::before, .ax-voices .ax-label::before { background: var(--ember-glow); }
+.ax-btn--ember { background: var(--ember); border-color: var(--ember); color: #fff; }
+.ax-btn--ember:hover { background: #8f3f0c; border-color: #8f3f0c; color: #fff; }
+.ax-btn--glow { background: var(--ember-glow); border-color: var(--ember-glow); color: var(--ink-deep); }
+.ax-btn--glow:hover { background: #fff; border-color: #fff; color: var(--ink-deep); }
+.ax-cta .ax-btn:not(.ax-btn--ghost) { background: var(--ember); border-color: var(--ember); color: #fff; }
+.ax-cta .ax-btn:not(.ax-btn--ghost):hover { background: #8f3f0c; border-color: #8f3f0c; }
+.tk-nums b, .csl-card__stats b, .bp-does li:first-child .bp-does__n { color: var(--ember); }
+.bp-hero__art::before { background: var(--ember); opacity: 0.85; }
