@@ -41,7 +41,7 @@ export default function Page() {
               <h1 className="ax-h1 ax-h1--home">Leadership development with <em>anti&#8209;racism</em> at its core.</h1>
               <p className="ax-lead">Apex Educate helps schools and organisations grow confident, inclusive leaders through coaching, year-long programmes and consultancy, led by Rachel Clarke.</p>
               <div className="ax-actions" style={{ paddingTop: 6 }}>
-                <a href={contact.bookingUrl} target="_blank" rel="noopener noreferrer" className="ax-btn ax-btn--sea">Book a free call</a>
+                <a href={contact.bookingUrl} target="_blank" rel="noopener noreferrer" className="ax-btn ax-btn--glow">Book a free call</a>
                 <Link href="/speaking#tedx" className="ax-btn ax-btn--ghost">▶&nbsp; Watch the TEDx talk</Link>
               </div>
             </div>

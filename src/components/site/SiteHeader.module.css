@@ -12,8 +12,8 @@
 .link[aria-current="page"], .link:hover { border-bottom-color: var(--sea); color: var(--navy); }
 .actions { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
 .login { font-weight: 600; font-size: 15px; color: var(--navy); text-decoration: none; border: 1px solid rgba(28,52,69,0.25); border-radius: 999px; padding: 9px 20px; }
-.book { font-weight: 600; font-size: 15px; color: #fff; background: #0f2233; text-decoration: none; border-radius: 999px; padding: 11px 20px; }
-.book:hover { color: #0f2233; background: var(--sea); }
+.book { font-weight: 600; font-size: 15px; color: #fff; background: var(--ember); text-decoration: none; border-radius: 999px; padding: 11px 20px; }
+.book:hover { color: #fff; background: #8f3f0c; }
 .login:hover { border-color: var(--navy); color: var(--navy); }
 .menuButton { display: none; width: 44px; height: 44px; border: 0; background: transparent; padding: 0; align-items: center; justify-content: center; color: var(--ink); cursor: pointer; }
 .mobileMenu { display: flex; flex-direction: column; gap: 4px; padding: 8px 20px 24px; border-top: 1px solid var(--line); }

@@ -1020,3 +1020,11 @@ h1 em, h2 em { font-family: var(--voice); font-style: italic; color: var(--accen
 .ax-cta .ax-btn:not(.ax-btn--ghost):hover { background: #8f3f0c; border-color: #8f3f0c; }
 .tk-nums b, .csl-card__stats b, .bp-does li:first-child .bp-does__n { color: var(--ember); }
 .bp-hero__art::before { background: var(--ember); opacity: 0.85; }
+
+/* More orange (Dec 17): header button, dark-section accents, homepage hero */
+.ax-hero-ink .ax-h1 em, .ax-navy .ax-h1 em, .ax-navy .ax-h2 em, .ax-navy .ax-mega em, .ax-ink .ax-h1 em, .ax-ink .ax-h2 em, .ax-ink .ax-mega em { color: var(--ember-glow); }
+.ax-hero-ink .ax-framed::before { background: var(--ember); }
+.ax-hero-ink .ax-stat b { color: var(--ember-glow); }
+.ax-tile__n { background: var(--ember); color: #fff; }
+.ax-voice-mark { color: var(--ember-glow); }
+.ax-voices .ax-h2 em { color: var(--ember-glow); }
